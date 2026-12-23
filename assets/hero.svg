@@ -30,16 +30,52 @@
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/>
     </pattern>
+    <linearGradient id="nameShimmer" x1="-0.6" y1="0" x2="0.2" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.48" stop-color="#ffffff"/>
+      <stop offset="0.56" stop-color="#ffd9bd"/>
+      <stop offset="0.64" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-0.7;0.9;0.9" keyTimes="0;0.55;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.1;1.7;1.7" keyTimes="0;0.55;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="accentClip"><rect x="74" y="232" width="54" height="4" rx="2"/></clipPath>
     <clipPath id="frame">
       <rect x="1" y="1" width="1198" height="418" rx="28"/>
     </clipPath>
   </defs>
+  <style>
+    .orbit { transform-box: fill-box; transform-origin: center; animation: orbitSpin 70s linear infinite; }
+    .orbit-rev { transform-box: fill-box; transform-origin: center; animation: orbitSpinRev 46s linear infinite; }
+    .glow-pulse { transform-box: fill-box; transform-origin: center; animation: glowPulse 7s ease-in-out infinite; }
+    .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 4.5s ease-in-out infinite; }
+    .twinkle-d1 { animation-delay: 1.1s; }
+    .twinkle-d2 { animation-delay: 2.2s; }
+    .twinkle-d3 { animation-delay: 3.1s; }
+    .wave-light { stroke-dasharray: 110 760; animation: waveFlow 11s linear infinite; }
+    .wave-light-slow { stroke-dasharray: 80 820; animation: waveFlow 16s linear infinite reverse; }
+    .dot-pulse { transform-box: fill-box; transform-origin: center; animation: dotPulse 2.6s ease-in-out infinite; }
+    .dot-ring { transform-box: fill-box; transform-origin: center; animation: dotRing 2.6s ease-out infinite; }
+    .accent-sweep { animation: accentSweep 5.5s ease-in-out infinite; }
+    @keyframes orbitSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes orbitSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.72; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.28; transform: scale(0.82); } 50% { opacity: 0.95; transform: scale(1.18); } }
+    @keyframes waveFlow { from { stroke-dashoffset: 870; } to { stroke-dashoffset: 0; } }
+    @keyframes dotPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.28); } }
+    @keyframes dotRing { 0% { opacity: 0.55; transform: scale(0.65); } 70%, 100% { opacity: 0; transform: scale(2.1); } }
+    @keyframes accentSweep { 0%, 100% { transform: translateX(-58px); opacity: 0; } 18% { opacity: 0.95; } 52% { transform: translateX(58px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit, .orbit-rev, .glow-pulse, .twinkle, .wave-light, .wave-light-slow, .dot-pulse, .dot-ring, .accent-sweep { animation: none !important; }
+    }
+  </style>
+
 
   <g clip-path="url(#frame)">
     <rect width="1200" height="420" fill="url(#bg)"/>
     <rect width="1200" height="420" fill="url(#dots)"/>
     <ellipse cx="930" cy="205" rx="300" ry="230" fill="url(#glow)"/>
-    <ellipse cx="1030" cy="90" rx="210" ry="150" fill="url(#orangeGlow)"/>
+    <ellipse class="glow-pulse" cx="1030" cy="90" rx="210" ry="150" fill="url(#orangeGlow)"/>
 
     <!-- Perspective floor grid -->
     <g stroke="#ffffff" stroke-opacity="0.13" stroke-width="1">
@@ -63,18 +99,27 @@
       <path d="M-40 272 C145 218 280 318 455 268 C630 218 745 300 925 256 C1050 226 1140 258 1240 232" stroke-width="1" opacity="0.42"/>
     </g>
 
+    <g fill="none" stroke="#f97316" stroke-linecap="round">
+      <path class="wave-light" d="M-40 300 C150 238 285 348 470 292 C650 238 760 330 940 282 C1060 250 1140 286 1240 258" stroke-width="2" opacity="0.5"/>
+      <path class="wave-light-slow" d="M-40 326 C160 268 300 368 480 318 C660 268 780 352 950 308 C1070 278 1150 310 1240 288" stroke-width="1.4" opacity="0.34"/>
+    </g>
+
     <!-- Small orbit marks -->
     <g fill="#ffffff">
-      <circle cx="742" cy="86" r="2.5" opacity="0.75"/>
-      <circle cx="790" cy="132" r="1.8" opacity="0.45"/>
-      <circle cx="1108" cy="330" r="2.4" opacity="0.65"/>
-      <circle cx="660" cy="330" r="1.8" opacity="0.4"/>
-      <circle cx="108" cy="54" r="2" opacity="0.5"/>
+      <circle class="twinkle" cx="742" cy="86" r="2.5" opacity="0.75"/>
+      <circle class="twinkle twinkle-d1" cx="790" cy="132" r="1.8" opacity="0.45"/>
+      <circle class="twinkle twinkle-d2" cx="1108" cy="330" r="2.4" opacity="0.65"/>
+      <circle class="twinkle twinkle-d3" cx="660" cy="330" r="1.8" opacity="0.4"/>
+      <circle class="twinkle twinkle-d1" cx="108" cy="54" r="2" opacity="0.5"/>
     </g>
 
     <!-- Radial quick-access dial motif -->
     <g transform="translate(930 205)">
-      <circle r="154" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 9"/>
+      <g class="orbit">
+        <circle r="154" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 9"/>
+        <circle cx="0" cy="-154" r="4" fill="#f97316"/>
+        <circle cx="154" cy="0" r="2.5" fill="#ffffff" opacity="0.7"/>
+      </g>
       <circle r="132" fill="#0b0f14" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
       <path d="M-132 0 A132 132 0 0 1 0 -132 L0 0 Z" fill="#ffffff" opacity="0.055"/>
       <path d="M0 -132 A132 132 0 0 1 132 0 L0 0 Z" fill="#ffffff" opacity="0.10"/>
@@ -89,7 +134,7 @@
       <circle r="86" fill="#111827" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.20"/>
       <circle r="66" fill="url(#dialFace)"/>
       <circle r="66" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
-      <circle r="52" fill="none" stroke="#111827" stroke-opacity="0.20" stroke-dasharray="2 5"/>
+      <circle class="orbit-rev" r="52" fill="none" stroke="#111827" stroke-opacity="0.22" stroke-dasharray="2 5"/>
       <g stroke="#111827" stroke-width="5" stroke-linecap="round">
         <path d="M-20 -12 H20"/>
         <path d="M-20 0 H20"/>
@@ -113,18 +158,19 @@
     <g font-family="Inter, Arial, sans-serif">
       <g transform="translate(72 62)">
         <rect width="178" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/>
-        <circle cx="18" cy="15" r="4" fill="#f97316"/>
+        <circle class="dot-pulse" cx="18" cy="15" r="4" fill="#f97316"/>
         <text x="32" y="20" font-size="12" font-weight="700" letter-spacing="2.4" fill="#e5e7eb">GITHUB PROFILE</text>
       </g>
-      <text x="72" y="150" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Md. Abdulla</text>
-      <text x="72" y="210" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Al Mahmud</text>
+      <text x="72" y="150" font-size="58" font-weight="800" letter-spacing="-1.5" fill="url(#nameShimmer)">Md. Abdulla</text>
+      <text x="72" y="210" font-size="58" font-weight="800" letter-spacing="-1.5" fill="url(#nameShimmer)">Al Mahmud</text>
       <rect x="74" y="232" width="54" height="4" rx="2" fill="#f97316"/>
+      <g clip-path="url(#accentClip)"><rect class="accent-sweep" x="74" y="232" width="26" height="4" fill="#ffffff" opacity="0"/></g>
       <text x="142" y="244" font-size="21" font-weight="650" fill="#e5e7eb">Web Developer</text>
       <text x="72" y="278" font-size="19" fill="#c9d1d9">AI-assisted product builder</text>
       <text x="72" y="310" font-size="16" font-weight="600" letter-spacing="0.4" fill="#9ca3af">React  ·  Next.js  ·  Node.js  ·  TypeScript</text>
       <g transform="translate(72 338)">
         <rect width="330" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
-        <circle cx="18" cy="17" r="4" fill="#f97316"/>
+        <circle class="dot-ring" cx="18" cy="17" r="6" fill="none" stroke="#f97316" stroke-width="1.5" opacity="0"/><circle class="dot-pulse" cx="18" cy="17" r="4" fill="#f97316"/>
         <text x="32" y="22" font-size="13" font-weight="600" fill="#e5e7eb">Currently building Feriwala AI Marketing</text>
       </g>
       <text x="1070" y="382" font-size="12" font-weight="600" letter-spacing="2" fill="#9ca3af" text-anchor="end">BANGLADESH</text>
