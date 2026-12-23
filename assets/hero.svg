@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder</title>
+  <desc id="desc">Dark monochrome hero banner with wave lines, perspective grid, and a radial quick-access dial motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050607"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.72" stop-color="#9ca3af" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dialFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#d1d5db"/>
+      <stop offset="1" stop-color="#6b7280"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="418" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#dots)"/>
+    <ellipse cx="930" cy="205" rx="300" ry="230" fill="url(#glow)"/>
+    <ellipse cx="1030" cy="90" rx="210" ry="150" fill="url(#orangeGlow)"/>
+
+    <!-- Perspective floor grid -->
+    <g stroke="#ffffff" stroke-opacity="0.13" stroke-width="1">
+      <path d="M-80 420 L430 292"/>
+      <path d="M120 420 L520 292"/>
+      <path d="M340 420 L610 292"/>
+      <path d="M570 420 L700 292"/>
+      <path d="M800 420 L790 292"/>
+      <path d="M1030 420 L880 292"/>
+      <path d="M1260 420 L970 292"/>
+      <path d="M0 326 H1200"/>
+      <path d="M0 352 H1200"/>
+      <path d="M0 384 H1200"/>
+    </g>
+
+    <!-- Layered monochrome waves -->
+    <g fill="none" stroke="url(#wave)" stroke-linecap="round">
+      <path d="M-40 300 C150 238 285 348 470 292 C650 238 760 330 940 282 C1060 250 1140 286 1240 258" stroke-width="2"/>
+      <path d="M-40 326 C160 268 300 368 480 318 C660 268 780 352 950 308 C1070 278 1150 310 1240 288" stroke-width="1.4" opacity="0.72"/>
+      <path d="M-40 352 C170 300 315 388 490 344 C665 300 800 374 965 334 C1080 308 1155 334 1240 318" stroke-width="1" opacity="0.5"/>
+      <path d="M-40 272 C145 218 280 318 455 268 C630 218 745 300 925 256 C1050 226 1140 258 1240 232" stroke-width="1" opacity="0.42"/>
+    </g>
+
+    <!-- Small orbit marks -->
+    <g fill="#ffffff">
+      <circle cx="742" cy="86" r="2.5" opacity="0.75"/>
+      <circle cx="790" cy="132" r="1.8" opacity="0.45"/>
+      <circle cx="1108" cy="330" r="2.4" opacity="0.65"/>
+      <circle cx="660" cy="330" r="1.8" opacity="0.4"/>
+      <circle cx="108" cy="54" r="2" opacity="0.5"/>
+    </g>
+
+    <!-- Radial quick-access dial motif -->
+    <g transform="translate(930 205)">
+      <circle r="154" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="3 9"/>
+      <circle r="132" fill="#0b0f14" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+      <path d="M-132 0 A132 132 0 0 1 0 -132 L0 0 Z" fill="#ffffff" opacity="0.055"/>
+      <path d="M0 -132 A132 132 0 0 1 132 0 L0 0 Z" fill="#ffffff" opacity="0.10"/>
+      <path d="M132 0 A132 132 0 0 1 0 132 L0 0 Z" fill="#f97316" opacity="0.10"/>
+      <path d="M0 132 A132 132 0 0 1 -132 0 L0 0 Z" fill="#ffffff" opacity="0.035"/>
+      <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="1">
+        <path d="M0 -132 V132"/>
+        <path d="M-132 0 H132"/>
+        <path d="M-93 -93 L93 93"/>
+        <path d="M93 -93 L-93 93"/>
+      </g>
+      <circle r="86" fill="#111827" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.20"/>
+      <circle r="66" fill="url(#dialFace)"/>
+      <circle r="66" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
+      <circle r="52" fill="none" stroke="#111827" stroke-opacity="0.20" stroke-dasharray="2 5"/>
+      <g stroke="#111827" stroke-width="5" stroke-linecap="round">
+        <path d="M-20 -12 H20"/>
+        <path d="M-20 0 H20"/>
+        <path d="M-20 12 H20"/>
+      </g>
+      <circle cx="0" cy="-108" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
+      <circle cx="108" cy="0" r="17" fill="#161b22" stroke="#f97316" stroke-opacity="0.75"/>
+      <circle cx="0" cy="108" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
+      <circle cx="-108" cy="0" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
+      <g font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc" text-anchor="middle">
+        <text x="0" y="-103">AI</text>
+        <text x="108" y="5">WEB</text>
+        <text x="0" y="113">UI</text>
+        <text x="-108" y="5">API</text>
+      </g>
+      <path d="M126 -28 C150 -20 164 -8 178 8" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
+      <circle cx="178" cy="8" r="3" fill="#f97316"/>
+    </g>
+
+    <!-- Identity text -->
+    <g font-family="Inter, Arial, sans-serif">
+      <g transform="translate(72 62)">
+        <rect width="178" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/>
+        <circle cx="18" cy="15" r="4" fill="#f97316"/>
+        <text x="32" y="20" font-size="12" font-weight="700" letter-spacing="2.4" fill="#e5e7eb">GITHUB PROFILE</text>
+      </g>
+      <text x="72" y="150" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Md. Abdulla</text>
+      <text x="72" y="210" font-size="58" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Al Mahmud</text>
+      <rect x="74" y="232" width="54" height="4" rx="2" fill="#f97316"/>
+      <text x="142" y="244" font-size="21" font-weight="650" fill="#e5e7eb">Web Developer</text>
+      <text x="72" y="278" font-size="19" fill="#c9d1d9">AI-assisted product builder</text>
+      <text x="72" y="310" font-size="16" font-weight="600" letter-spacing="0.4" fill="#9ca3af">React  ·  Next.js  ·  Node.js  ·  TypeScript</text>
+      <g transform="translate(72 338)">
+        <rect width="330" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+        <circle cx="18" cy="17" r="4" fill="#f97316"/>
+        <text x="32" y="22" font-size="13" font-weight="600" fill="#e5e7eb">Currently building Feriwala AI Marketing</text>
+      </g>
+      <text x="1070" y="382" font-size="12" font-weight="600" letter-spacing="2" fill="#9ca3af" text-anchor="end">BANGLADESH</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="28" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>
