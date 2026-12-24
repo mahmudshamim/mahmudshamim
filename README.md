@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder" width="100%" />
+<img src="assets/hero.svg?v=2" alt="Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder" width="100%" />
 
 <br />
+
+<img src="assets/roles.svg?v=2" alt="Web Developer, AI-assisted product builder, React plus Next.js plus Node.js, currently building Feriwala AI Marketing" width="760" />
+
+<br /><br />
 
 <a href="https://mahmud-dev.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-mahmud--dev.vercel.app-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" />
@@ -23,7 +27,7 @@
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## About Me
 
@@ -56,7 +60,7 @@ My background in **UI/UX design and IT operations** gives me a practical edge: I
 
 **Training:** Programming Hero Complete Web Development, Ostad UI/UX Graduation Program.
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## Currently Building
 
@@ -81,7 +85,7 @@ My background in **UI/UX design and IT operations** gives me a practical edge: I
   </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## Featured Projects
 
@@ -117,7 +121,7 @@ My background in **UI/UX design and IT operations** gives me a practical edge: I
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## Tech Stack
 
@@ -146,13 +150,13 @@ My background in **UI/UX design and IT operations** gives me a practical edge: I
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mahmudshamim&amp;show_icons=true&amp;theme=dark&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=f97316&amp;border_color=30363d&amp;hide_border=false" alt="Mahmud GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=mahmudshamim&amp;show_icons=true&amp;hide_rank=true&amp;theme=dark&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=f97316&amp;border_color=30363d&amp;hide_border=false" alt="Mahmud GitHub statistics" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmudshamim&amp;layout=compact&amp;langs_count=8&amp;theme=dark&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;border_color=30363d&amp;hide_border=false" alt="Mahmud top languages" />
 
 <br />
@@ -165,11 +169,15 @@ My background in **UI/UX design and IT operations** gives me a practical edge: I
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mahmudshamim&amp;bg_color=0d1117&amp;border_color=30363d&amp;color=c9d1d9&amp;title_color=ffffff&amp;line=f97316&amp;point=ffffff&amp;area=true&amp;area_color=f97316&amp;hide_border=false&amp;custom_title=Contribution%20Activity" alt="Mahmud GitHub contribution activity graph" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmudshamim/mahmudshamim/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmudshamim/mahmudshamim/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/mahmudshamim/mahmudshamim/output/github-contribution-grid-snake-dark.svg" alt="Animated snake eating Mahmud GitHub contribution graph" width="100%" />
+</picture>
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="assets/divider.svg?v=2" alt="" width="100%" />
 
 ## Connect
 
