@@ -68,12 +68,20 @@
     @keyframes waveFlow { from { stroke-dashoffset: 870; } to { stroke-dashoffset: 0; } }
     @keyframes dotPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.28); } }
     @keyframes dotRing { 0% { opacity: 0.55; transform: scale(0.65); } 70%, 100% { opacity: 0; transform: scale(2.1); } }
-    @keyframes mascotFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes mascotFloat { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-16px) rotate(1.5deg); } }
+    .mascot-wave { transform-box: fill-box; transform-origin: 82% 88%; animation: mascotWave 1.15s ease-in-out infinite; }
+    @keyframes mascotWave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-24deg); } }
+    .mascot-eyes { animation: mascotLook 5s ease-in-out infinite; }
+    @keyframes mascotLook { 0%,18%,100% { transform: translateX(0); } 28%,42% { transform: translateX(-7px); } 58%,74% { transform: translateX(7px); } }
+    .hey-bubble { transform-box: fill-box; transform-origin: 18% 100%; animation: heyPop 6s ease-in-out infinite; }
+    @keyframes heyPop { 0% { opacity: 0; transform: scale(0.55) rotate(-5deg); } 7% { opacity: 1; transform: scale(1.08) rotate(2deg); } 12%,58% { opacity: 1; transform: scale(1) rotate(0deg); } 68%,100% { opacity: 0; transform: scale(0.75) translateY(6px); } }
+    .antenna-dot { transform-box: fill-box; transform-origin: center; animation: antennaPulse 1.6s ease-in-out infinite; }
+    @keyframes antennaPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.28); } }
     @keyframes mascotBlink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(0.12); } }
     @keyframes chipFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     @keyframes accentSweep { 0%, 100% { transform: translateX(-58px); opacity: 0; } 18% { opacity: 0.95; } 52% { transform: translateX(58px); opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
-      .orbit, .orbit-rev, .glow-pulse, .twinkle, .wave-light, .wave-light-slow, .dot-pulse, .dot-ring, .accent-sweep, .mascot-float, .mascot-blink, .chip-float { animation: none !important; }
+      .orbit, .orbit-rev, .glow-pulse, .twinkle, .wave-light, .wave-light-slow, .dot-pulse, .dot-ring, .accent-sweep, .mascot-float, .mascot-blink, .chip-float, .mascot-wave, .mascot-eyes, .hey-bubble, .antenna-dot { animation: none !important; }
     }
   </style>
 
@@ -132,27 +140,34 @@
       <ellipse cx="0" cy="150" rx="92" ry="14" fill="#000000" opacity="0.32"/>
       <g class="mascot-float">
         <path d="M0 -112 V-146" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
-        <circle cx="0" cy="-156" r="14" fill="#f97316"/><circle cx="-5" cy="-161" r="4" fill="#ffffff"/>
+        <g class="antenna-dot"><circle cx="0" cy="-156" r="14" fill="#f97316"/><circle cx="-5" cy="-161" r="4" fill="#ffffff"/></g>
         <rect x="-108" y="-68" width="27" height="68" rx="13" fill="#334155"/>
         <rect x="81" y="-68" width="27" height="68" rx="13" fill="#334155"/>
         <circle cx="-94" cy="-34" r="7" fill="#38bdf8"/><circle cx="94" cy="-34" r="7" fill="#38bdf8"/>
         <rect x="-88" y="-112" width="176" height="150" rx="46" fill="#f8fafc"/>
         <rect x="-68" y="-90" width="136" height="106" rx="32" fill="#0f172a"/>
-        <g class="mascot-blink">
+        <g class="mascot-eyes"><g class="mascot-blink">
           <circle cx="-30" cy="-46" r="10" fill="#38bdf8"/><circle cx="30" cy="-46" r="10" fill="#38bdf8"/>
           <circle cx="-27" cy="-49" r="3" fill="#ffffff"/><circle cx="33" cy="-49" r="3" fill="#ffffff"/>
-        </g>
+        </g></g>
         <path d="M-23 -12 Q0 7 23 -12" fill="none" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
         <circle cx="-49" cy="-16" r="9" fill="#fb923c" opacity="0.88"/><circle cx="49" cy="-16" r="9" fill="#fb923c" opacity="0.88"/>
         <path d="M-58 48 Q0 72 58 48 L50 108 Q0 128 -50 108Z" fill="#1d4ed8"/>
         <circle cx="0" cy="82" r="16" fill="#f97316"/>
         <text x="0" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">AI</text>
-        <path d="M-86 66 Q-124 46 -118 4" fill="none" stroke="#e2e8f0" stroke-width="19" stroke-linecap="round"/>
-        <circle cx="-118" cy="-2" r="15" fill="#f8fafc"/>
+        <g class="mascot-wave">
+          <path d="M-86 66 Q-124 46 -118 4" fill="none" stroke="#e2e8f0" stroke-width="19" stroke-linecap="round"/>
+          <circle cx="-118" cy="-2" r="15" fill="#f8fafc"/>
+          <path d="M-132 -18 L-142 -34 M-118 -20 L-118 -40 M-104 -18 L-94 -34" stroke="#f8fafc" stroke-width="7" stroke-linecap="round"/>
+        </g>
         <rect x="54" y="60" width="98" height="64" rx="10" fill="#111827" stroke="#475569"/>
         <rect x="63" y="69" width="80" height="42" rx="5" fill="#082f49"/>
         <text x="103" y="97" text-anchor="middle" font-family="monospace" font-size="19" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
         <path d="M45 124 H161 L171 139 H35Z" fill="#334155"/>
+      </g>
+      <g class="hey-bubble">
+        <path d="M-176 -154 Q-176 -184 -146 -184 H-78 Q-48 -184 -48 -154 Q-48 -124 -78 -124 H-128 L-150 -98 L-146 -124 H-146 Q-176 -124 -176 -154Z" fill="#ffffff"/>
+        <text x="-112" y="-143" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#111827">Hey!</text>
       </g>
       <g font-family="Inter, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle">
         <g class="chip-float"><rect x="-154" y="-128" width="48" height="26" rx="13" fill="#111827" stroke="#f97316" stroke-opacity="0.8"/><text x="-130" y="-111" fill="#ffffff">AI</text></g>
