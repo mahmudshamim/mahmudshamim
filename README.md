@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg?v=2" alt="Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder" width="100%" />
+<img src="assets/hero.svg?v=3" alt="Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder, with Code Bot mascot" width="100%" />
 
 <br />
 
