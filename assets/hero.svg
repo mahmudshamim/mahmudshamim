@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
   <title id="title">Md. Abdulla Al Mahmud, Web Developer and AI-assisted product builder</title>
-  <desc id="desc">Dark monochrome hero banner with wave lines, perspective grid, and a radial quick-access dial motif.</desc>
+  <desc id="desc">Dark hero banner with wave lines, perspective grid, and an original animated Code Bot mascot.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050607"/>
@@ -57,6 +57,10 @@
     .dot-pulse { transform-box: fill-box; transform-origin: center; animation: dotPulse 2.6s ease-in-out infinite; }
     .dot-ring { transform-box: fill-box; transform-origin: center; animation: dotRing 2.6s ease-out infinite; }
     .accent-sweep { animation: accentSweep 5.5s ease-in-out infinite; }
+    .mascot-float { transform-box: fill-box; transform-origin: center; animation: mascotFloat 4.2s ease-in-out infinite; }
+    .mascot-blink { transform-box: fill-box; transform-origin: center; animation: mascotBlink 4.8s ease-in-out infinite; }
+    .chip-float { transform-box: fill-box; transform-origin: center; animation: chipFloat 5s ease-in-out infinite; }
+    .chip-float-d { animation-delay: 1.4s; }
     @keyframes orbitSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes orbitSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
     @keyframes glowPulse { 0%, 100% { opacity: 0.72; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
@@ -64,9 +68,12 @@
     @keyframes waveFlow { from { stroke-dashoffset: 870; } to { stroke-dashoffset: 0; } }
     @keyframes dotPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.28); } }
     @keyframes dotRing { 0% { opacity: 0.55; transform: scale(0.65); } 70%, 100% { opacity: 0; transform: scale(2.1); } }
+    @keyframes mascotFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes mascotBlink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(0.12); } }
+    @keyframes chipFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
     @keyframes accentSweep { 0%, 100% { transform: translateX(-58px); opacity: 0; } 18% { opacity: 0.95; } 52% { transform: translateX(58px); opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
-      .orbit, .orbit-rev, .glow-pulse, .twinkle, .wave-light, .wave-light-slow, .dot-pulse, .dot-ring, .accent-sweep { animation: none !important; }
+      .orbit, .orbit-rev, .glow-pulse, .twinkle, .wave-light, .wave-light-slow, .dot-pulse, .dot-ring, .accent-sweep, .mascot-float, .mascot-blink, .chip-float { animation: none !important; }
     }
   </style>
 
@@ -113,45 +120,46 @@
       <circle class="twinkle twinkle-d1" cx="108" cy="54" r="2" opacity="0.5"/>
     </g>
 
-    <!-- Radial quick-access dial motif -->
-    <g transform="translate(930 205)">
+
+    <!-- Original Code Bot mascot, added to the previous banner -->
+    <g transform="translate(930 208)">
       <g class="orbit">
-        <circle r="154" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 9"/>
-        <circle cx="0" cy="-154" r="4" fill="#f97316"/>
-        <circle cx="154" cy="0" r="2.5" fill="#ffffff" opacity="0.7"/>
+        <circle r="164" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 9"/>
+        <circle cx="0" cy="-164" r="4" fill="#f97316"/>
+        <circle cx="164" cy="0" r="2.5" fill="#ffffff" opacity="0.7"/>
       </g>
-      <circle r="132" fill="#0b0f14" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
-      <path d="M-132 0 A132 132 0 0 1 0 -132 L0 0 Z" fill="#ffffff" opacity="0.055"/>
-      <path d="M0 -132 A132 132 0 0 1 132 0 L0 0 Z" fill="#ffffff" opacity="0.10"/>
-      <path d="M132 0 A132 132 0 0 1 0 132 L0 0 Z" fill="#f97316" opacity="0.10"/>
-      <path d="M0 132 A132 132 0 0 1 -132 0 L0 0 Z" fill="#ffffff" opacity="0.035"/>
-      <g stroke="#ffffff" stroke-opacity="0.18" stroke-width="1">
-        <path d="M0 -132 V132"/>
-        <path d="M-132 0 H132"/>
-        <path d="M-93 -93 L93 93"/>
-        <path d="M93 -93 L-93 93"/>
+      <circle r="142" fill="#0b0f14" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.14"/>
+      <ellipse cx="0" cy="150" rx="92" ry="14" fill="#000000" opacity="0.32"/>
+      <g class="mascot-float">
+        <path d="M0 -112 V-146" stroke="#e2e8f0" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="0" cy="-156" r="14" fill="#f97316"/><circle cx="-5" cy="-161" r="4" fill="#ffffff"/>
+        <rect x="-108" y="-68" width="27" height="68" rx="13" fill="#334155"/>
+        <rect x="81" y="-68" width="27" height="68" rx="13" fill="#334155"/>
+        <circle cx="-94" cy="-34" r="7" fill="#38bdf8"/><circle cx="94" cy="-34" r="7" fill="#38bdf8"/>
+        <rect x="-88" y="-112" width="176" height="150" rx="46" fill="#f8fafc"/>
+        <rect x="-68" y="-90" width="136" height="106" rx="32" fill="#0f172a"/>
+        <g class="mascot-blink">
+          <circle cx="-30" cy="-46" r="10" fill="#38bdf8"/><circle cx="30" cy="-46" r="10" fill="#38bdf8"/>
+          <circle cx="-27" cy="-49" r="3" fill="#ffffff"/><circle cx="33" cy="-49" r="3" fill="#ffffff"/>
+        </g>
+        <path d="M-23 -12 Q0 7 23 -12" fill="none" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="-49" cy="-16" r="9" fill="#fb923c" opacity="0.88"/><circle cx="49" cy="-16" r="9" fill="#fb923c" opacity="0.88"/>
+        <path d="M-58 48 Q0 72 58 48 L50 108 Q0 128 -50 108Z" fill="#1d4ed8"/>
+        <circle cx="0" cy="82" r="16" fill="#f97316"/>
+        <text x="0" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">AI</text>
+        <path d="M-86 66 Q-124 46 -118 4" fill="none" stroke="#e2e8f0" stroke-width="19" stroke-linecap="round"/>
+        <circle cx="-118" cy="-2" r="15" fill="#f8fafc"/>
+        <rect x="54" y="60" width="98" height="64" rx="10" fill="#111827" stroke="#475569"/>
+        <rect x="63" y="69" width="80" height="42" rx="5" fill="#082f49"/>
+        <text x="103" y="97" text-anchor="middle" font-family="monospace" font-size="19" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
+        <path d="M45 124 H161 L171 139 H35Z" fill="#334155"/>
       </g>
-      <circle r="86" fill="#111827" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.20"/>
-      <circle r="66" fill="url(#dialFace)"/>
-      <circle r="66" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1"/>
-      <circle class="orbit-rev" r="52" fill="none" stroke="#111827" stroke-opacity="0.22" stroke-dasharray="2 5"/>
-      <g stroke="#111827" stroke-width="5" stroke-linecap="round">
-        <path d="M-20 -12 H20"/>
-        <path d="M-20 0 H20"/>
-        <path d="M-20 12 H20"/>
+      <g font-family="Inter, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle">
+        <g class="chip-float"><rect x="-154" y="-128" width="48" height="26" rx="13" fill="#111827" stroke="#f97316" stroke-opacity="0.8"/><text x="-130" y="-111" fill="#ffffff">AI</text></g>
+        <g class="chip-float chip-float-d"><rect x="112" y="-126" width="56" height="26" rx="13" fill="#111827" stroke="#ffffff" stroke-opacity="0.28"/><text x="140" y="-109" fill="#ffffff">WEB</text></g>
+        <g class="chip-float chip-float-d"><rect x="-158" y="104" width="46" height="26" rx="13" fill="#111827" stroke="#ffffff" stroke-opacity="0.28"/><text x="-135" y="121" fill="#ffffff">UI</text></g>
+        <g class="chip-float"><rect x="120" y="108" width="50" height="26" rx="13" fill="#111827" stroke="#38bdf8" stroke-opacity="0.75"/><text x="145" y="125" fill="#ffffff">API</text></g>
       </g>
-      <circle cx="0" cy="-108" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
-      <circle cx="108" cy="0" r="17" fill="#161b22" stroke="#f97316" stroke-opacity="0.75"/>
-      <circle cx="0" cy="108" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
-      <circle cx="-108" cy="0" r="17" fill="#161b22" stroke="#ffffff" stroke-opacity="0.28"/>
-      <g font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc" text-anchor="middle">
-        <text x="0" y="-103">AI</text>
-        <text x="108" y="5">WEB</text>
-        <text x="0" y="113">UI</text>
-        <text x="-108" y="5">API</text>
-      </g>
-      <path d="M126 -28 C150 -20 164 -8 178 8" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
-      <circle cx="178" cy="8" r="3" fill="#f97316"/>
     </g>
 
     <!-- Identity text -->
